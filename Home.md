@@ -1,1 +1,1 @@
-Welcome to the go-timer wiki!
+[An Introduction Of Hierarchical Timing Wheels](https://github.com/singchia/go-timer/wiki/An-Introduction-Of-Hierarchical-Timing-Wheels)
